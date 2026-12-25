@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>С Новым годом!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1><span>С Новым годом,</span> <span>любовь моя!</span></h1>
+<div class="area"><div class="tree" id="tree">
+<svg viewBox="0 0 400 640" aria-hidden="true">
+<rect x="178" y="585" width="44" height="45" rx="4" fill="#6b4630"/>
+<g fill="#1F4D3A" stroke="#2f6b50" stroke-width="2">
+<path d="M200 370L396 590Q200 625 4 590Z"/>
+<path d="M200 280L378 500Q200 535 22 500Z"/>
+<path d="M200 190L355 400Q200 435 45 400Z"/>
+<path d="M200 110L325 300Q200 332 75 300Z"/>
+<path d="M200 45L290 200Q200 228 110 200Z"/>
+</g>
+<g id="deco"></g>
+<path fill="#E9C46A" d="M200 12l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z"/>
+</svg>
+</div></div>
+</main>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="music" aria-label="Музыка" aria-pressed="false">♪</button>
+<dialog id="box">
+<button class="x" aria-label="Закрыть">×</button>
+<button class="prev" aria-label="Предыдущее фото">‹</button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button class="next" aria-label="Следующее фото">›</button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

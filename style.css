@@ -1,0 +1,36 @@
+@font-face{font-family:GV;src:url(fonts/GreatVibes.ttf);font-display:swap}
+@font-face{font-family:MS;src:url(fonts/MarckScript.ttf);font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0B1733;color:#F5F8FF;overflow-x:hidden;font-family:GV,MS,cursive}
+main{height:100vh;height:100svh;min-height:600px;display:flex;flex-direction:column}
+h1{font-weight:400;font-size:clamp(36px,min(7vh,5vw),84px);line-height:1.15;text-align:center;white-space:nowrap;padding:12px 8px 6px}
+.area{flex:1;min-height:0;container-type:size;display:flex;justify-content:center}
+.tree{--w:max(330px,min(100cqw,62.5cqh));--d:clamp(70px,11vh,110px);position:relative;flex:none;width:var(--w);height:calc(var(--w)*1.6)}
+svg{display:block;width:100%;height:100%}
+.ph{position:absolute;width:var(--d);height:var(--d);transform:translate(-50%,-50%);border:3px solid #E9C46A;border-radius:50%;overflow:hidden;background:#1F4D3A;cursor:pointer;transition:transform .2s;box-shadow:0 3px 10px #0008}
+.ph img{position:absolute;max-width:none}
+button:focus-visible{outline:3px solid #F5F8FF;outline-offset:2px}
+.light{fill:none;stroke-width:6;stroke-linecap:round;stroke-dasharray:0 68;animation:tw 2.4s ease-in-out infinite alternate}
+.halo{stroke-width:15;opacity:.3}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#music{position:fixed;right:8px;bottom:8px;width:40px;height:40px;border-radius:50%;border:2px solid #E9C46A;background:#0B1733;color:#E9C46A;font-size:20px;cursor:pointer;opacity:.7}
+#music[aria-pressed=true]{background:#9E2A3F;opacity:1}
+#music[hidden]{display:none}
+dialog{border:0;background:transparent;color:#F5F8FF;width:100%;height:100%;max-width:100%;max-height:100%;overflow:hidden}
+dialog[open]{display:flex;align-items:center;justify-content:center}
+dialog::backdrop{background:#050b1cee}
+figure{text-align:center;font:32px/1.2 MS,cursive}
+figure img{display:block;margin:0 auto 12px;max-width:90vw;max-height:74vh;border:3px solid #E9C46A;border-radius:12px}
+figcaption{max-width:90vw;padding:0 8px}
+dialog button{position:absolute;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:#0B1733cc;color:#E9C46A;font:32px/1 sans-serif;cursor:pointer}
+.x{top:12px;right:12px}
+.prev{left:8px;top:50%}
+.next{right:8px;top:50%}
+@media(max-width:600px){
+main{min-height:470px}
+h1{font-size:clamp(32px,min(12vw,7svh),54px)}
+h1 span{display:block}
+.tree{--w:max(240px,min(100cqw,62.5cqh));--d:max(52px,calc(var(--w)*.17))}
+}
+@media(min-width:601px) and (hover:hover){.ph:hover{transform:translate(-50%,-50%) scale(1.07);z-index:1}}
